@@ -2,6 +2,8 @@
 
 ## Clave PGP
 
+[![PGP](https://arl3t.github.io/arl3t-pgp/badge.svg)](https://arl3t.github.io/arl3t-pgp/) · Página de validación, verificada en cada ejecución de CI: [arl3t.github.io/arl3t-pgp](https://arl3t.github.io/arl3t-pgp/)
+
 Para escribirme cifrado o verificar mis firmas. Comprobá siempre la huella antes de confiar en la clave.
 
 | | |
